@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/image">
+        <file>assets/CardsCreator_Icon_noBg_Gemini_Generated.png</file>
+    </qresource>
+</RCC>
